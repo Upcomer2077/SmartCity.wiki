@@ -3,6 +3,10 @@
 The Container diagram shows the high-level shape of the software architecture and how responsibilities are distributed across runtime instances.
 
 ```mermaid
+---
+config:
+  layout: elk
+---
 flowchart TB
     %% --- Users ---
     Guest["👥 Guest User\n(Browser)"]

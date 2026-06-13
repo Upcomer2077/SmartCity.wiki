@@ -3,6 +3,10 @@
 The System Context diagram provides a high-level overview of the SmartCity platform, showing how users and external systems interact with it.
 
 ```mermaid
+---
+config:
+  layout: elk
+---
 flowchart TB
     %% --- Element Definitions ---
     

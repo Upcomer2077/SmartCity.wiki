@@ -3,6 +3,10 @@
 This diagram details the internal software modules, controllers, and services inside the **Core Backend (FastAPI)** container and maps their interfaces to adjacent system containers.
 
 ```mermaid
+---
+config:
+  layout: elk
+---
 flowchart TB
     %% --- External Containers (C2 Context) ---
     WebUI["🖥️ Web Application\n(NuxtJS 3 / TypeScript)\n\nServes static content \nand renders reactive dashboards."]
