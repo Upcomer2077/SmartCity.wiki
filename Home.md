@@ -6,14 +6,14 @@ Welcome to the SmartCity technical knowledge base. It contains a complete descri
 
 ### 🏗️ Architectural Requirements and C4
 
-* [Architecture Goals] (architecture_goals) — basic business and technical goals.
-* [C4: Context] (c4_1_context) — system boundaries and user interactions.
-* [C4: Containers] (c4_2_container) — applications, services, and data warehouses.
+* [Architecture Goals](architecture_goals) — basic business and technical goals.
+* [C4: Context](c4_1_context) — system boundaries and user interactions.
+* [C4: Containers](c4_2_container) — applications, services, and data warehouses.
 
 ### 📊 Data Models
 
-* [Data Dictionary] (data_dictionary) — description of terms and entities.
-* [ER Diagram] (ER_diagram) — logical diagram of relationships in the database.
+* [Data Dictionary](data_dictionary) — description of terms and entities.
+* [ER Diagram](ER_diagram) — logical diagram of relationships in the database.
 
 ### ⚙️ Processes and Scenarios
 
@@ -22,7 +22,7 @@ Welcome to the SmartCity technical knowledge base. It contains a complete descri
 
 ### 🔄 Development standarts
 
-* [Rules](rules) - project best pracrices
+* [Rules](rules) - project best practices
 
 ---
 
