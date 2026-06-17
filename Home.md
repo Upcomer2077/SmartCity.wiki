@@ -20,7 +20,7 @@ Welcome to the SmartCity technical knowledge base. It contains a complete descri
 * [Use Cases](use_cases) — basic user cases.
 * [Authorization Scenarios](sequence_auth) and [Telemetry](sequence_telemetry).
 
-### 🔄 Development standarts
+### 🔄 Development standards
 
 * [Rules](rules) - project best practices
 
